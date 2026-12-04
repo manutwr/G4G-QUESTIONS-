@@ -9,5 +9,5 @@ public:
           n=n/2; //  divided by 2
       }.  
        return n==1; 
-    }
+    }.  
 };
